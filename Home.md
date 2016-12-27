@@ -52,11 +52,15 @@ Please note that:
 * All the participants are invited to submit a paper containing the research aspects of their systems to the ESWC 2017 Workshop on Emotions, Modality, Sentiment Analysis and the Semantic Web (http://www.maurodragoni.com/research/opinionmining/events/)
 
 ### Important Dates
-* **Friday March Xth, 2017, 23:59 (CET)**: First step submission
-* **Friday March Xth, 2017, 23:59 (CET)**: Notification of acceptance
-* **Friday April Xth, 2017, 23:59 (CET)**: Second step submission
-* **Friday May Xth, 2017, 23:59 (CET)**: Test data published
+* **Friday March 10th, 2017, 23:59 (CET)**: First step submission
+* **Friday March 17th, 2017, 23:59 (CET)**: Notification of acceptance
+* **Friday March 31th, 2017, 23:59 (CET)**: Second step submission
+* **Friday March 14th, 2017, 23:59 (CET)**: Reviews
+* **Sunday April 23th, 2017, 23:59 (CET)**: Camera ready Papers
+* **Thursday May 25th, 2017, 23:59 (CET)**: Test data published
 * **Sunday May 28th - June 1st, 2017**: The Challenge takes place at ESWC-17
+* **Sunday May 28th - June 30th, 2017**: Camera ready paper for the challenge post proceedings (15 pages document)
+
 
 ### Challenge Criteria
 This challenge focuses on the introduction, presentation, development and discussion of novel approaches to semantic sentiment analysis. Participants will have to design a semantic opinion-mining engine that exploits Semantic Web knowledge bases, e.g.,  ontologies, DBpedia, etc., to perform multi-domain sentiment analysis. The main motivation for this challenge is to go beyond a mere word-level analysis of natural language text and provide novel semantic tools and techniques that allow a more efficient passage from (unstructured) natural language to (structured) machine-processable data in potentially any domain.
