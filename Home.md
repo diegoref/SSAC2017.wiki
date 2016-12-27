@@ -16,7 +16,7 @@ The produced discussion spanned a wide range of domains and different areas such
 
 This explosion of activities and data brought to several opportunities that can be exploited in both research and industrial world. One of them concerns the mining and detection of users' opinions which started back in 2003 (with the classical problem of polarity detection) and several variations have been proposed. Therefore, today there are still open challenges that have raised interest within the scientific community where new hybrid approaches are being proposed that, making use of new lexical resources, natural language processing techniques and semantic web best practices, bring substantial benefits.
 
-Computer World\footnote{Computer World, 25 October 2004, Vol. 38, NO 43.} estimates that 70\%-80\% of all digital data consists of unstructured content, much of which is locked away across a variety of different data stores, locations and formats. Besides, accurately analyzing the text in an understandable manner is still far from being solved as this is extremely difficult. In fact, mining, detecting and assessing opinions and sentiments from natural language involves a deep (lexical, syntactic, semantic) understanding of most of the explicit and implicit, regular and irregular rules proper of a language.
+Computer World [1] estimates that 70\%-80\% of all digital data consists of unstructured content, much of which is locked away across a variety of different data stores, locations and formats. Besides, accurately analyzing the text in an understandable manner is still far from being solved as this is extremely difficult. In fact, mining, detecting and assessing opinions and sentiments from natural language involves a deep (lexical, syntactic, semantic) understanding of most of the explicit and implicit, regular and irregular rules proper of a language.
 
 Existing approaches are mainly focused on the identification of parts of the text where opinions and sentiments can be explicitly expressed such as polarity terms, expressions, statements that express emotions. They usually adopt purely syntactical approaches and are heavily dependent on the source language and the domain of the input text. It follows that they miss many language patterns where opinions can be expressed because this would involve a deep analysis of the semantics of a sentence.
 Today, several tools exist that can help understanding the semantics of a sentence. This offers an exciting research opportunity and challenge to the Semantic Web community as well. 
@@ -26,6 +26,7 @@ Therefore, the Semantic Sentiment Analysis Challenge looks for systems that can 
 
 By relying on large semantic knowledge bases, Semantic Web best practices and techniques, and new lexical resources, semantic sentiment analysis steps away from blind use of keywords, simple statistical analysis based on syntactical rules, but rather relies on the implicit, semantics features associated with natural language concepts. Unlike purely syntactical techniques, semantic sentiment analysis approaches are able to detect sentiments that are implicitly expressed within the text, topics referred by those sentiments and are able to obtain higher performances than pure statistical methods.
 
+[1] Computer World, 25 October 2004, Vol. 38, NO 43.
 
 ### Submissions
 Two steps submission
@@ -41,7 +42,7 @@ First step:
 Second step (for accepted systems only):
 * Paper (max 15 pages): full description of the submitted system.
 * Web Access: applications should be either accessible via web or downloadable or anyway a RESTful API must be provided to run the challenge testset. If an application is not publicly accessible, password must be provided for reviewers. A short set of instructions on how to use the application or the RESTFul API must be provided as well.
-* If accepted, the authors will have the possibility to present a poster and a demo advertising their work or networking during a dedicated session.
+* The authors will have the possibility to present a poster and a demo advertising their work or networking during a dedicated session.
 
 Please note that:
 * Papers must comply with the LNCS style
@@ -94,14 +95,13 @@ The basic task of the challenge is the binary polarity detection, i.e. for each 
 </Sentences>
 
 ```
-Input is the same without the polarity tag.
-Dataset will be composed by one million of reviews collected from the
-Amazon web site and split in 20 different categories: Amazon Instant Video, Automotive, Baby, Beauty, Books, Clothing Accessories, Electronics, Health, Home Kitchen, Movies TV, Music, Office Products, Patio, Pet Supplies, Shoes, Software, Sports Outdoors, Tools Home Improvement, Toys Games, and Video Games.
-The classification of each review (positive or negative) has been done according to the guidelines used for the construction of the Blitzer dataset [1].
+Input is the same without the _polarity_ tag.
+Dataset will be composed by one million of reviews collected from the Amazon web site and split in 20 different categories: Amazon Instant Video, Automotive, Baby, Beauty, Books, Clothing Accessories, Electronics, Health, Home Kitchen, Movies TV, Music, Office Products, Patio, Pet Supplies, Shoes, Software, Sports Outdoors, Tools Home Improvement, Toys Games, and Video Games.
+The classification of each review (positive or negative) has been done according to the guidelines used for the construction of the Blitzer dataset [2].
 Participants will evaluate their system by applying a cross-fold validation over the dataset where each fold is clearly delimited.
 The script to compute Precision, Recall, and F-Measure and the confusion matrix will be provided to participants through the website of the challenge.
 
-[1] Blitzer J., Dredze M., Pereira F.. Biographies, Bollywood, Boom-boxes and Blenders: Domain Adaptation for Sentiment Classification. Association of Computational Linguistics (ACL), 2007.
+[2] Blitzer J., Dredze M., Pereira F.. Biographies, Bollywood, Boom-boxes and Blenders: Domain Adaptation for Sentiment Classification. Association of Computational Linguistics (ACL), 2007.
 
 
 ### Task #2: Polarity Detection in presence of metaphorical language
@@ -132,15 +132,19 @@ The output format for such a task is the following:\\
     </sentence>
 </Sentences>
 ```
-Input is the same without the polarity tag.
+Input is the same without the _polarity_ tag.
 Dataset will be composed by three thousands of tweets collected from Twitter and already classified according to a discrete [-5,+5] polarity range.
-The manual annotation of each tweet will be performed using Crowdflower [2].
+The manual annotation of each tweet will be performed using Crowdflower [3].
 The script to compute Precision, Recall, and F-Measure will be provided to participants through the website of the challenge.
 
-[2] https://www.crowdflower.com/
+[3] https://www.crowdflower.com/
 
 ### Task #3: Aspect-Based Sentiment Analysis
-The output of this Task will be a set of aspects of the reviewed product and a binary polarity value associated to each of such aspects. So, for example, while for the Task \#1 an overall polarity (positive or negative) is expected for a review about a mobile phone, this Task requires a set of aspects (such as `speaker', `touchscreen', `camera', etc.) and a polarity value (positive OR negative) associated with each of such aspects. Engines will be assessed according to both aspect extraction and aspect polarity detection using precision, recall and F-measure similarly as performed during the first Concept-Level Sentiment Analysis Challenge held during ESWC2014 and re-proposed at SemEval 2015 Task12\footnote{\url{www.alt.qcri.org/semeval2015/task12/}}. The output format for such a task is the following:
+The output of this Task will be a set of aspects of the reviewed product and a binary polarity value associated to each of such aspects. So, for example, while for the Task #1 an overall polarity (positive or negative) is expected for a review about a mobile phone, this Task requires a set of aspects (such as `speaker', `touchscreen', `camera', etc.) and a polarity value (positive OR negative) associated with each of such aspects. Engines will be assessed according to both aspect extraction and aspect polarity detection using precision, recall and F-measure similarly as performed during the first Concept-Level Sentiment Analysis Challenge held during ESWC2014 and re-proposed at SemEval 2015 Task12 [4]
+
+[4] http://www.alt.qcri.org/semeval2015/task12/
+
+The output format for such a task is the following:
 
 ### Task #3
 ```xml
@@ -171,7 +175,7 @@ The output of this Task will be a set of aspects of the reviewed product and a b
         </sentences>
     </Review>
 ```
-Input is the same without the Opinions tag and its descendants nodes.
+Input is the same without the _Opinions_ tag and its descendants nodes.
 As training set, we will use the dataset provided by the last two editions of SemEval; as test set we will extract around 100 sentences from the web where we will annotate aspects and their related polarity. 
 Two experts will annotate the sentences and disagreements will be analyzed.
 Precision, Recall and F-Measure will be computed with respect to the extraction of concepts and the computation of their polarity.
@@ -215,6 +219,7 @@ The queries format will be the following:
     </query>
 </queries>
 ```
+
 The output format should look like the following:
 
 
@@ -223,8 +228,8 @@ The output format should look like the following:
 <Ranks>
 	<query id="q0">
 		<position value="1" documentId="0"/>
-	    <position value="2" documentId="1"/>
-    </query>
+	        <position value="2" documentId="1"/>
+        </query>
 </Ranks>
 ```
 
@@ -236,7 +241,11 @@ The first 20 documents returned by each participant will be manually judged.
 
 
 ### Task #5: Frame entities Identification
-The Challenge focuses on semantic fine-grained sentiment analysis. This means that the proposed engines must work beyond word/syntax level, hence addressing a concepts/semantics perspective. This task will evaluate the capabilities of the proposed systems to identify the objects involved in a typical opinion frame according to their role: holders, topics, opinion concepts (i.e. terms referring to highly polarised concepts). For example, in a sentence such as \textit{The mayor is loved by the people in the city, but he has been criticized by the state government}\footnote{taken from \textit{Sentiment Analysis and Opinion Mining, Bing Liu, 2012}}, an approach should be able to identify that \textit{the people} and \textit{state government} are the opinion holders, \textit{is loved} and \textit{has been criticized} represent the opinion concepts, \textit{mayor} identifies a topic of the opinion and that there are two different opinion polarities mentioned in the sentence. The proposed engines will be evaluated according to precision, recall and F-measure. The output format for such a task is the following:
+The Challenge focuses on semantic fine-grained sentiment analysis. This means that the proposed engines must work beyond word/syntax level, hence addressing a concepts/semantics perspective. This task will evaluate the capabilities of the proposed systems to identify the objects involved in a typical opinion frame according to their role: holders, topics, opinion concepts (i.e. terms referring to highly polarised concepts). For example, in a sentence such as _The mayor is loved by the people in the city, but he has been criticized by the state government_ (taken from [5]), an approach should be able to identify that _the people_ and _state government_ are the opinion holders, _is loved_ and _has been criticized_ represent the opinion concepts, _mayor_ identifies a topic of the opinion and that there are two different opinion polarities mentioned in the sentence. The proposed engines will be evaluated according to precision, recall and F-measure.
+
+[5] Sentiment Analysis and Opinion Mining, Bing Liu, 2012
+
+The output format for such a task is the following:
 
 ## Task #5
 ```xml
@@ -264,7 +273,7 @@ The Challenge focuses on semantic fine-grained sentiment analysis. This means th
  </Sentences>
 ```
 
-Input is the same without the Frames tag and its descendants nodes.
+Input is the same without the _Frames_ tag and its descendants nodes.
 As training set, we will use the dataset adopted for the last edition of the challenge; a new set of 100 annotated sentences will constitute the test set and it will be built from scratch.
 2-4 experts will validate the annotations.
 Precision, Recall, and F-Measure will be computed against the number of recognized entities and the script to compute it will be provided to participants through the website of the challenge. 
@@ -292,7 +301,7 @@ The output format for such a task is the following:
  </Sentences>
 ```
 
-Input is the same without the value tag. Training set and test set will be collected from the web, manually annotating 200 documents as subjective or objective. 2-4 experts will validate the annotations for this task.
+Input is the same without the _value_ tag. Training set and test set will be collected from the web, manually annotating 200 documents as subjective or objective. 2-4 experts will validate the annotations for this task.
 
 
 ### Judging and Prizes
