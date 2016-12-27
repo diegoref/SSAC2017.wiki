@@ -1,24 +1,30 @@
-… co-located with: <a href="http://2016.eswc-conferences.org">Extended Semantic Web Conference 2016</a>
+… co-located with: <a href="http://2017.eswc-conferences.org">Extended Semantic Web Conference 2017</a>
 
 … sponsored by: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.springer.com/"><img src="http://www.springer.com/spcom/sites/sgw/images/logo.png" width="200px" title="Sponsored by Springer" alt="Sponsored by Springer"/></a>
 
 
 ## News ##
-**Test set can be downloaded from http://www.maurodragoni.com/research/opinionmining/datasets/challenge2016/eswc2016_ssa_challenge_testset.zip**
 
 **The Challenge is open! Please subscribe to [the mailing list](#mailing-list) to be kept up to date.**
 
-The ESWC-16 Challenge on Semantic Sentiment Analysis is open to everyone from industry and academia working within the sentiment analysis area. 
+The ESWC-17 Challenge on Semantic Sentiment Analysis is open to everyone from industry and academia working within the sentiment analysis area. 
 
 ###  Background and Relevance for the Semantic Web community
-Social media evolution has given users one important opportunity for expressing, sharing and commenting their thoughts and opinions online. The information thus produced is related to many different areas such as commerce, tourism, education, health and causes the size of the Social Web to expand exponentially.
-There is a great opportunity that arises from this amount of information which is the one to automatically detect and mine the opinions of the users. This has raised further interest within the scientific community where open challenges still exist and the business world where social analysis brings substantial benefits. According to an IDC survey, the amount of unstructured text occupies 80% of the digital space with respect to the 20% of the structured text. Besides, there are not so many solutions that can accurately analyse the text and present insights in an understandable manner as this task is still extremely difficult. In fact, mining opinions and sentiments from natural language involves a deep understanding of most of the explicit and implicit, regular and irregular, syntactical and semantic rules proper of a language.
-Existing approaches are mainly focused on the identification of parts of the text where opinions and sentiments can be explicitly expressed such as polarity terms, expressions, affect words. They usually adopt purely syntactical approaches and are heavily dependant on the source language of the input text. It follows that they miss many language patterns where opinions can be expressed because this would involve a deep analysis of the semantics of a sentence.
+The development of Web 2.0 has given users important tools and opportunities to create, participate and populate blogs, review sites, web forums, social networks and online discussions.  Tracking emotions and opinions on certain subjects allows identifying users' expectations, feelings, needs, reactions against particular events, political view towards certain ideas, etc. Therefore, mining, extracting and understanding opinion data from text that reside in online discussions is currently a hot topic for the research community and a key asset for industry.
 
-One example is constituted by the presence of implicit opinions deriving from particular use of verbs that are difficult to catch using a classical sentiment analysis tool.
-As an example, a sentence such as _Players of that soccer team are happy that the president has fired the coach_ includes the verb are that carries a positive sentiment tone happy of the expressed opinion. However, this is not enough for a complete sentiment analysis of this sentence. With classical sentiment analysis approaches we can only state that the sentence expresses a positive opinion on the event has fired and nothing else. With fine-grained sentiment analysis we can go one step deeper as it focuses on a semantic analysis of text through the use of web ontologies, semantic resources, or semantic networks, allowing the identification of opinion data which with only natural language techniques would be very difficult. Fine-Grained sentiment analysis allows, in the example above, detecting a negative opinions of the holder Players towards the subject coach.
-Understanding the semantics of a sentence offers an exciting research opportunity and challenge to the Semantic Web community as well. In fact, the Fine-Grained Sentiment Analysis Challenge aims to go beyond a mere word-level analysis of text and provides novel methods to opinion mining and sentiment analysis that can transform more efficiently unstructured textual information to structured machine-processable data, in potentially any domain.
-By relying on large semantic knowledge bases and Semantic Web best practices and techniques, fine-grained sentiment analysis steps away from blind use of keywords, simple statistical analysis based on syntactical rules, but rather relies on the implicit features associated with natural language concepts. Unlike purely syntactical techniques, semantic sentiment analysis approaches are able to detect also sentiments that are implicitly expressed within the text.
+The produced discussion spanned a wide range of domains and different areas such as commerce, tourism, education, health, etc. Moreover, this comes back and feeds the Web 2.0 itself thus bringing to an exponential expansion.
+
+This explosion of activities and data brought to several opportunities that can be exploited in both research and industrial world. One of them concerns the mining and detection of users' opinions which started back in 2003 (with the classical problem of polarity detection) and several variations have been proposed. Therefore, today there are still open challenges that have raised interest within the scientific community where new hybrid approaches are being proposed that, making use of new lexical resources, natural language processing techniques and semantic web best practices, bring substantial benefits.
+
+Computer World\footnote{Computer World, 25 October 2004, Vol. 38, NO 43.} estimates that 70\%-80\% of all digital data consists of unstructured content, much of which is locked away across a variety of different data stores, locations and formats. Besides, accurately analyzing the text in an understandable manner is still far from being solved as this is extremely difficult. In fact, mining, detecting and assessing opinions and sentiments from natural language involves a deep (lexical, syntactic, semantic) understanding of most of the explicit and implicit, regular and irregular rules proper of a language.
+
+Existing approaches are mainly focused on the identification of parts of the text where opinions and sentiments can be explicitly expressed such as polarity terms, expressions, statements that express emotions. They usually adopt purely syntactical approaches and are heavily dependent on the source language and the domain of the input text. It follows that they miss many language patterns where opinions can be expressed because this would involve a deep analysis of the semantics of a sentence.
+Today, several tools exist that can help understanding the semantics of a sentence. This offers an exciting research opportunity and challenge to the Semantic Web community as well. 
+For example, sentic computing is a multi-disciplinary approach to natural language processing and understanding at the crossroads between affective computing, information extraction, and common-sense reasoning, which exploits both computer and human sciences to better interpret and process social information on the Web. 
+
+Therefore, the Semantic Sentiment Analysis Challenge looks for systems that can transform unstructured textual information to structured machine processable data in any domain by using recent advances in natural language processing, sentiment analysis and semantic web.
+
+By relying on large semantic knowledge bases, Semantic Web best practices and techniques, and new lexical resources, semantic sentiment analysis steps away from blind use of keywords, simple statistical analysis based on syntactical rules, but rather relies on the implicit, semantics features associated with natural language concepts. Unlike purely syntactical techniques, semantic sentiment analysis approaches are able to detect sentiments that are implicitly expressed within the text, topics referred by those sentiments and are able to obtain higher performances than pure statistical methods.
 
 
 ### Submissions
@@ -26,19 +32,23 @@ Two steps submission
 
 First step:
 * Abstract: no more than 200 words.
-* Paper (max 4 pages): containing the details of the system, including why the system is innovative, which features or functions the system provides, what design choices were made and what lessons were learned, how the semantics has been employed and which tasks the system addresses. 
+* Paper (max 4 pages): Paper: containing the details of the system, including why the system is innovative, which features or functions the system provides, what design choices were made and what lessons were learned, how the semantics has been employed and which tasks the system addresses. The paper should be up to 8 pages length. Industrial tools with non disclosure restrictions are also allowed to participate, and in this case they are asked to:
+** explain even at a higher level their approach and engine macro-components, why it is innovative, and how the semantics is involved};
+** provide free access (even limited) for research purposes to their engine, especially to make repeatable the challenge results or other experiments possibly included in their paper
+
+
 
 Second step (for accepted systems only):
 * Paper (max 15 pages): full description of the submitted system.
-* Web Access: applications should be either accessible via the web or downloadable. If an application is not publicly accessible, password must be provided for reviewers. A short set of instructions on how to use the application should be provided as well.
-* If accepted, the authors will have the possibility to present a poster and a demo advertising their work in a dedicated networking session.
+* Web Access: applications should be either accessible via web or downloadable or anyway a RESTful API must be provided to run the challenge testset. If an application is not publicly accessible, password must be provided for reviewers. A short set of instructions on how to use the application or the RESTFul API must be provided as well.
+* If accepted, the authors will have the possibility to present a poster and a demo advertising their work or networking during a dedicated session.
 
 Please note that:
 * Papers must comply with the LNCS style
-* Papers are submitted in PDF format via the <a href='https://easychair.org/conferences/?conf=emsasw2016'>EasyChair</a> submission pages (remember to check the topic <b>Challenge</b>).
+* Papers are submitted in PDF format via the <a href='https://easychair.org/conferences/?conf=emsasw2017'>EasyChair</a> submission pages (remember to check the topic <b>Challenge</b>).
 * Accepted papers will be published by Springer.
 * Extended versions of best systems will be invited to journal special issues.
-* All the participants are invited to submit a paper containing the research aspects of their systems to the ESWC 2016 Workshop on Emotions, Modality, Sentiment Analysis and the Semantic Web (http://www.maurodragoni.com/research/opinionmining/events/)
+* All the participants are invited to submit a paper containing the research aspects of their systems to the ESWC 2017 Workshop on Emotions, Modality, Sentiment Analysis and the Semantic Web (http://www.maurodragoni.com/research/opinionmining/events/)
 
 ### Important Dates
 * **Friday March 18th, 2016, 23:59 (CET)**: First step submission
@@ -48,8 +58,11 @@ Please note that:
 * **Sunday May 29 - June 2, 2016**: The Challenge takes place at ESWC-16
 
 ### Challenge Criteria
-This challenge focuses on the introduction, presentation, development and discussion of novel approaches to semantic sentiment analysis. Participants will have to design a semantic opinion-mining engine that exploits Semantic Web knowledge bases, e.g., ontologies, DBpedia, etc., to perform multi-domain sentiment analysis. The main motivation for this challenge is to go beyond a mere word-level analysis of natural language text and provide novel semantic tools and techniques that allow a more efficient passage from (unstructured) natural language to (structured) machine-processable data in potentially any domain.
-The submitted systems must provide an output according to Semantic Web standards (RDF, OWL, etc.). Systems must have a semantic flavour (e.g., by making use of Linked Data or known semantic networks within their core functionalities) and authors need to show how the introduction of semantics improves the precision of their methods. Existing natural language processing methods or statistical approaches can be used too as long as the semantics plays a role within the core approach and improves the precision (engines based merely on syntax/word-count will be excluded from the competition). The target language is English and multi-language capability is a plus.
+This challenge focuses on the introduction, presentation, development and discussion of novel approaches to semantic sentiment analysis. Participants will have to design a semantic opinion-mining engine that exploits Semantic Web knowledge bases, e.g.,  ontologies, DBpedia, etc., to perform multi-domain sentiment analysis. The main motivation for this challenge is to go beyond a mere word-level analysis of natural language text and provide novel semantic tools and techniques that allow a more efficient passage from (unstructured) natural language to (structured) machine-processable data in potentially any domain.
+
+The submitted systems must provide an output according to Semantic Web standards (RDF, OWL, etc.). Systems must have a semantic flavour (e.g., by making use of Linked Data or known semantic networks within their core functionalities) and authors need to show how the introduction of semantics improves the performance of their methods.
+Existing natural language processing methods or statistical approaches can be used too as long as the semantics plays a role within the core approach and improves the precision (engines based merely on syntax/word-count will be excluded from the competition).
+The target language is English and multi-language capability is a plus.
 
 ### Tasks
 The Fine-Grained Sentiment Analysis Challenge is defined in terms of different tasks. The first task is elementary whereas the others are more advanced.
