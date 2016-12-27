@@ -55,7 +55,7 @@ Please note that:
 * **Friday March Xth, 2017, 23:59 (CET)**: Notification of acceptance
 * **Friday April Xth, 2017, 23:59 (CET)**: Second step submission
 * **Friday May Xth, 2017, 23:59 (CET)**: Test data published
-* **Sunday May X - June Y, 2017**: The Challenge takes place at ESWC-17
+* **Sunday May 28th - June 1st, 2017**: The Challenge takes place at ESWC-17
 
 ### Challenge Criteria
 This challenge focuses on the introduction, presentation, development and discussion of novel approaches to semantic sentiment analysis. Participants will have to design a semantic opinion-mining engine that exploits Semantic Web knowledge bases, e.g.,  ontologies, DBpedia, etc., to perform multi-domain sentiment analysis. The main motivation for this challenge is to go beyond a mere word-level analysis of natural language text and provide novel semantic tools and techniques that allow a more efficient passage from (unstructured) natural language to (structured) machine-processable data in potentially any domain.
