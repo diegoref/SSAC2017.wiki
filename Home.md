@@ -33,7 +33,8 @@ Two steps submission
 
 First step:
 * Abstract: no more than 200 words.
-* Paper (max 4 pages): Paper: containing the details of the system, including why the system is innovative, which features or functions the system provides, what design choices were made and what lessons were learned, how the semantics has been employed and which tasks the system addresses. The paper should be up to 8 pages length. Industrial tools with non disclosure restrictions are also allowed to participate, and in this case they are asked to:
+* Paper (max 4 pages): containing the details of the system, including why the system is innovative, which features or functions the system provides, what design choices were made and what lessons were learned, how the semantics has been employed and which tasks the system addresses. 
+Industrial tools with non disclosure restrictions are also allowed to participate, and in this case they are asked to:
    - explain even at a higher level their approach and engine macro-components, why it is innovative, and how the semantics is involved};
    - provide free access (even limited) for research purposes to their engine, especially to make repeatable the challenge results or other experiments possibly included in their paper
 
