@@ -316,7 +316,7 @@ One award will be given for each task (the winner of each task will be the one w
 
 The awards will consist in Springer vouchers and cash prize (depending on sponsors availability).
 
-Besides, each challenge paper will be included in a Springer book as already done in challenge editions of 2014 and 2015.
+Besides, each challenge paper will be included in a Springer book as already done in challenge editions of 2014, 2015 and 2016.
 
 
 ### Organizers
