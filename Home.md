@@ -358,4 +358,4 @@ Emanuele Di Rosa, PhD, is currently Chief Scientific Officer at Finsa s.p.a., le
 
 ### MAILING LIST
 To ask questions and information please join our Google Group (https://groups.google.com/forum/#!forum/semantic-sentiment-analysis).
-After you join the group, you can post messages to the topic "_ESWC2016 Fine-Grained Sentiment Analysis Challenge_"
+After you join the group, you can post messages to the topic "_ESWC2017 Semantic Sentiment Analysis Challenge_"
