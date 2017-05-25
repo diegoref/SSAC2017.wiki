@@ -110,7 +110,7 @@ The script to compute Precision, Recall, and F-Measure and the confusion matrix 
 
 
 ### Task #2: Polarity Detection in presence of metaphorical language
-The basic task of the challenge is binary polarity detection of tweets containing expressions such as irony, metaphors, sarcasm. The proposed semantic opinion-mining engines will be assessed according to precision, recall and F-measure computed on the confusion matrix of detected polarity values (positive OR negative) for each tweet of the evaluation dataset.
+The basic task of the challenge is binary (positive or negative) polarity detection of tweets containing expressions such as irony, metaphors, sarcasm. The proposed semantic opinion-mining engines will be assessed according to precision, recall and F-measure computed on the confusion matrix of detected polarity values (positive OR negative) for each tweet of the evaluation dataset.
 The output format for such a task is the following:
 
 
@@ -124,7 +124,7 @@ The output format for such a task is the following:
         Especially when I'm on my period and have awful cramps.
         </text>
         <polarity>
-        -4
+        negative
         </polarity>
     </sentence>
     <sentence id="apparel_1">
@@ -132,13 +132,13 @@ The output format for such a task is the following:
         I literally love Stephen A smith haha he's hilarious
         </text>
         <polarity>
-        3
+        positive
         </polarity>
     </sentence>
 </Sentences>
 ```
 Input is the same without the _polarity_ tag.
-Dataset will be composed by three thousands of tweets collected from Twitter and already classified according to a discrete [-5,+5] polarity range.
+Dataset will be composed by three thousands of tweets collected from Twitter and already classified with [positive,negative] polarity values.
 The manual annotation of each tweet will be performed using Crowdflower [3].
 The script to compute Precision, Recall, and F-Measure will be provided to participants through the website of the challenge.
 
