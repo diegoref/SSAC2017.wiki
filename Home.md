@@ -110,7 +110,7 @@ The script to compute Precision, Recall, and F-Measure and the confusion matrix 
 
 
 ### Task #2: Polarity Detection in presence of metaphorical language
-The basic task of the challenge is binary (positive or negative) polarity detection of tweets containing expressions such as irony, metaphors, sarcasm. The proposed semantic opinion-mining engines will be assessed according to precision, recall and F-measure computed on the confusion matrix of detected polarity values (positive OR negative) for each tweet of the evaluation dataset.
+The basic task of the challenge is polarity detection (positive or negative or neutral) of tweets containing expressions such as irony, metaphors, sarcasm. The proposed semantic opinion-mining engines will be assessed according to precision, recall and F-measure computed on the confusion matrix of detected polarity values (positive OR negative) for each tweet of the evaluation dataset.
 The output format for such a task is the following:
 
 
@@ -138,7 +138,7 @@ The output format for such a task is the following:
 </Sentences>
 ```
 Input is the same without the _polarity_ tag.
-Dataset will be composed by three thousands of tweets collected from Twitter and already classified with [positive,negative] polarity values.
+Dataset will be composed by three thousands of tweets collected from Twitter and already classified with [positive,negative,neutral] polarity values.
 The manual annotation of each tweet will be performed using Crowdflower [3].
 The script to compute Precision, Recall, and F-Measure will be provided to participants through the website of the challenge.
 
