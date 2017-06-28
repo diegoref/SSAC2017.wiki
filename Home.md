@@ -86,7 +86,7 @@ The target language is English and multi-language capability is a plus.
 The Semantic Sentiment Analysis Challenge is defined in terms of different tasks. The first task is elementary whereas the others are more advanced.
 
 ### Task #1: Polarity Detection
-The basic task of the challenge is the binary polarity detection, i.e. for each review of the evaluation dataset (test set), the goal is to detect its polarity value (positive OR negative). The participant semantic opinion-mining engines will be assessed according to precision, recall and F-measure computed on the confusion matrix of detected polarity values. In the final ranking to determine the winner, tools will be ordered according to the average F-measure calculated considering the F-measure obtained on each class. Participants can assume that there will be no neutral reviews. The output format for such a task is the following:
+The basic idea of this task is the binary polarity detection, i.e. for each review of the evaluation dataset (test set), the goal is to detect its polarity value (positive OR negative). The participant semantic opinion-mining engines will be assessed according to precision, recall and F-measure computed on the confusion matrix of detected polarity values. In the final ranking to determine the winner, tools will be ordered according to the average F-measure calculated considering the F-measure obtained on each class. Participants can assume that there will be no neutral reviews. The output format for such a task is the following:
 
 ### Task #1
 ```xml
@@ -122,7 +122,7 @@ The script to compute Precision, Recall, and F-Measure and the confusion matrix 
 
 
 ### Task #2: Polarity Detection in presence of metaphorical language
-The basic task of the challenge is polarity detection (positive or negative or neutral) of tweets containing expressions such as irony, metaphors, sarcasm. The proposed semantic opinion-mining engines will be assessed according to precision, recall and F-measure computed on the confusion matrix of detected polarity values (positive OR negative) for each tweet of the evaluation dataset.
+The basic idea of this task is polarity detection (positive or negative or neutral) of tweets containing expressions such as irony, metaphors, sarcasm. The proposed semantic opinion-mining engines will be assessed according to precision, recall and F-measure computed on the confusion matrix of detected polarity values (positive OR negative) for each tweet of the evaluation dataset.
 The output format for such a task is the following:
 
 
@@ -223,7 +223,7 @@ This task includes Information Retrieval (detect features of given entities), Na
         constructing the so-called Thirty Meter Telescope (TMT), which would cost $1.4 billion, at the Mauna Kea 
         volcano on Hawaii's Big Island.</text>
     </document>
-</Sentences>
+</documents>
 ```
 
 The queries format will be the following:
