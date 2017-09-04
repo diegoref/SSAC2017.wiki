@@ -159,7 +159,7 @@ The script to compute Precision, Recall, and F-Measure will be provided to parti
 ### Task #3: Aspect-Based Sentiment Analysis
 The output of this Task will be a set of aspects of the reviewed product and a binary polarity value associated to each of such aspects. So, for example, while for the Task #1 an overall polarity (positive or negative) is expected for a review about a mobile phone, this Task requires a set of aspects (such as `speaker', `touchscreen', `camera', etc.) and a polarity value (positive OR negative) associated with each of such aspects. Engines will be assessed according to both aspect extraction and aspect polarity detection using precision, recall and F-measure similarly as performed during the first Concept-Level Sentiment Analysis Challenge held during ESWC2014 and re-proposed at SemEval 2015 Task12 [4]
 
-[4] http://www.alt.qcri.org/semeval2015/task12/
+[4] http://alt.qcri.org/semeval2015/task12/
 
 The output format for such a task is the following:
 
